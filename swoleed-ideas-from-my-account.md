@@ -192,7 +192,7 @@ This one system **connects every video you post**, which is exactly what turns v
 ---
 
 ### 8. "هاوي في رمضان" (Amateur in Ramadan), plan it NOW
-**Why:** **Ramadan 2027 starts around Feb 8.** It's the biggest content season in Kuwait. Fitness during fasting is a *huge* search topic, and the angle "an amateur trying to keep his gains while fasting" is honest and relatable.
+**Why:** **Ramadan 2027 starts around Feb 8.** It's the biggest content season in Kuwait. Fitness during fasting is a *huge* search topic, and the angle "an amateur trying to keep their gains while fasting" is honest and relatable.
 
 **Series plan (30 days, short daily Reels):**
 | Episode idea | Script hook |
